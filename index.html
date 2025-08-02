@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elson Personal Trainer</title>
+    
+    <!-- Link para a folha de estilo CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fontes do Google Fonts - Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-Fo3rlrZj/k7ujmZH5x5/P55l/Q2e/o9v0V8tG6yv15H9+H0iA6N5Zl0oO12/oG1g+1E5C5nK/jV+yv5x7fF8A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Cabeçalho e Navegação -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="img/WhatsApp Image 2025-08-01 at 21.28.01.jpeg" alt="Logo do Personal Trainer">
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        
+        <!-- Seção de Início (Hero) com Imagem de Fundo -->
+        <section id="home" class="hero">
+            <div class="container hero-content fade-in">
+                <h1>Transforme seu corpo, mude sua vida.</h1>
+                <p>Treinos personalizados e acompanhamento completo para você alcançar seus objetivos.</p>
+                <a href="#servicos" class="cta-button">Agende seu treino</a>
+            </div>
+        </section>
+
+        <!-- Seção Sobre o Personal -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2 class="section-title fade-in">Conheça o seu Personal</h2>
+                <div class="sobre-content">
+                    <img src="img/WhatsApp Image 2025-08-01 at 21.35.27.jpeg" alt="Foto do Personal Trainer" class="personal-photo fade-in-left">
+                    <div class="sobre-text fade-in-right">
+                        <h3>Olá, sou Elson.</h3>
+                        <p>Com mais de uma década de experiência no mundo fitness, minha paixão é ajudar pessoas a encontrarem a melhor versão de si mesmas. Trabalho com uma abordagem personalizada, combinando treino inteligente, técnicas de avaliação física e uma consultoria que vai além da academia. Acredito que o verdadeiro sucesso vem da consistência e de um plano bem-estruturado. Vamos juntos nessa jornada!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Serviços -->
+        <section id="servicos" class="section bg-dark">
+            <div class="container">
+                <h2 class="section-title fade-in">Nossos Serviços</h2>
+                <div class="servicos-grid">
+                    <!-- Card de Serviço 1 -->
+                    <div class="card fade-in">
+                        <i class="fas fa-dumbbell card-icon"></i>
+                        <h3>Treino Presencial</h3>
+                        <p>Plano de treino individualizado, acompanhamento em tempo real e correção de postura em suas sessões na academia.</p>
+                        <a href="#contato" class="cta-button-small">Saiba Mais</a>
+                    </div>
+                    <!-- Card de Serviço 2 -->
+                    <div class="card fade-in">
+                        <i class="fas fa-laptop-code card-icon"></i>
+                        <h3>Consultoria Online</h3>
+                        <p>Treino personalizado para ser feito onde você estiver, com acompanhamento semanal e suporte via WhatsApp.</p>
+                        <a href="#contato" class="cta-button-small">Saiba Mais</a>
+                    </div>
+                    <!-- Card de Serviço 3 -->
+                    <div class="card fade-in">
+                        <i class="fas fa-chart-line card-icon"></i>
+                        <h3>Avaliação Física e Planejamento</h3>
+                        <p>Análise completa do seu perfil, definição de metas e criação de um plano estratégico para resultados rápidos e seguros.</p>
+                        <a href="#contato" class="cta-button-small">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos -->
+        <section id="depoimentos" class="section">
+            <div class="container">
+                <h2 class="section-title fade-in">O que meus alunos dizem</h2>
+                <div class="depoimentos-grid">
+                    <!-- Depoimento 1 -->
+                    <div class="depoimento-card fade-in">
+                        <p>"Desde que comecei a treinar, consegui resultados que jamais imaginei. O acompanhamento é impecável!"</p>
+                        <span>- Maria S., 32 anos</span>
+                    </div>
+                    <!-- Depoimento 2 -->
+                    <div class="depoimento-card fade-in">
+                        <p>"A consultoria online se encaixou perfeitamente na minha rotina. O plano é desafiador e muito bem pensado."</p>
+                        <span>- João P., 45 anos</span>
+                    </div>
+                    <!-- Depoimento 3 -->
+                    <div class="depoimento-card fade-in">
+                        <p>"Excelente profissional! A dedicação e o conhecimento me fizeram superar os limites. Super recomendo."</p>
+                        <span>- Ana L., 28 anos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="section bg-dark">
+            <div class="container">
+                <h2 class="section-title fade-in">Agende sua avaliação</h2>
+                
+                <!-- AQUI ESTÁ A ALTERAÇÃO: SUBSTITUIÇÃO DO FORMULÁRIO POR UM LINK DO WHATSAPP -->
+                <div class="whatsapp-contact fade-in">
+                    <p>Entre em contato diretamente comigo pelo WhatsApp para agendar sua avaliação. Estou pronto para te ajudar a alcançar seus objetivos!</p>
+                    <a href="https://wa.me/559180739727?text=Olá, Elson! Gostaria de agendar uma avaliação e saber mais sobre seus serviços de personal trainer." class="cta-button" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Conversar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <!-- Por favor, substitua '#' pelo link do seu perfil do Instagram -->
+                <a href="https://www.instagram.com/especemsaudefisicaelongividade?igsh=Mmthb2ZkYXZwMHY1" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                <!-- Por favor, substitua '#' pelo link do seu perfil do Facebook -->
+                <a href="https://www.facebook.com/share/16jf1vDqpG/" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> ademirelson51@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Castanhal-PA</p>
+            </div>
+            <p class="copyright">&copy; 2025 Elson Personal Trainer. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Link para o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
